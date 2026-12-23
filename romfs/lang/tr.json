@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "app": "EKG3DS",
+    "version": "2.0.0",
+    "lang": "tr"
+  },
+  "tabs": {
+    "atlas": "Atlas",
+    "library": "Kütüphane",
+    "lab": "Canlı Lab",
+    "quiz": "Quiz"
+  }
+}
